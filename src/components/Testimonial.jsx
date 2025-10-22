@@ -54,7 +54,7 @@ const Testimonial = () => {
   const visibleContent = testiContent.slice(start, start + 2);
 
   return (
-    <section className="container-fluid bg-dark py-5 ">
+    <section className="container-fluid bg-dark py-5 " id="testimonials">
       <div className=" text-center text-white mb-5">
        
           <h2 className="fw-bold"> What our Clients say </h2>
